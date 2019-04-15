@@ -1,0 +1,14 @@
+Welcome to the new Veeplay SDK for Android Changelog repository.
+
+2.1.50 - Updated to modern OkHttp version, refactored the player-side HTTP client in order to provide maximum SSL compatibility and to minimize the possibility of crashes due to HTTP exceptions.
+2.1.45 - VAST 4.0 support
+2.1.44 - Added ability to prefer the MediaPlayer based renderer instead of the ExoPlayer one.
+2.1.43 - Minor bugfixes and dependent library updates
+2.1.41 - Unified behaviour of HTTP User Agent in requests made for retrieving JSON configurations, VAST tags & tracking or any non-streaming related HTTP requests
+2.1.39 - Bugfix for crash in case of AdBreaks configured without any url
+2.1.38 - Performance optimizations for fullscreen transitions when using web-based renderers
+
+
+
+
+
