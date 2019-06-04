@@ -2,6 +2,7 @@ Welcome to the new Veeplay SDK for Android Changelog repository.
 
 Please note that the 2.1.x branch will be maintained for the foreseeable future as the 3.x branch reaches maturity and our developers migrate to the new branch. Developers are encouraged to test Veeplay 3.x out and report any issues to the support team.
 
+- **3.0.4** - NPE crash bugfixes
 - **3.0.1** - Bugfixes in VAST4 macro replacements.
 - **3.0.0** - BETA. Added ExoPlayer 2.x renderer, support for VAST 4.1, support for CMAF streaming, major code cleanup. Most developer-facing APIs remain in place.
 - **2.1.51** - Bugfix for NPE crash during VAST 4.0/4.1 Viewability check
