@@ -2,6 +2,7 @@ Welcome to the new Veeplay SDK for Android Changelog repository.
 
 Please note that the 2.1.x branch will be maintained for the foreseeable future, however we recommend upgrading to the 3.x branch in order to enjoy ExoPlayer 2.x, VAST 4.1 and SSAI support.
 
+- **3.0.6** - Android Pie updates regarding deprecated Apache HTTP client.
 - **3.0.5** - Veeplay SSAI support, better logging and crash handling when receiving invalid tracking URLs, other minor bugfixes
 - **3.0.4** - NPE crash bugfixes
 - **3.0.1** - Bugfixes in VAST4 macro replacements.
