@@ -1,6 +1,6 @@
 # Overview
 
-Starting with version 3.1.1, the Veeplay Android SDK supports rendering to Google Cast devices without the need to additional plugins.
+Starting with version `3.1.1`, the Veeplay Android SDK supports rendering to Google Cast devices without the need to additional plugins.
 
 The integration is quite straightforward, the only requirement is calling `APSMediaPlayer.getInstance().setGoogleCastEnabled();` when initializing the player. 
 
