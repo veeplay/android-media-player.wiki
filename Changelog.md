@@ -1,7 +1,7 @@
 Welcome to the new Veeplay SDK for Android Changelog repository.
 
-Please note that the 2.1.x branch will be maintained for the foreseeable future, however we recommend upgrading to the 3.x branch in order to enjoy ExoPlayer 2.x, VAST 4.1 and SSAI support.
-
+- **3.1.1** - Native Google Cast extension support. Memory and performance optimizations. Switched to AndroidX libraries instead of the deprecated "Android Support" libraries. Compatibility checks should be run before publishing to production, please let us know if you encounter any issues.
+- **3.0.10** - Support changing the inline container while being in fullscreen mode. Bugfix for very long-running VAST retrieval processes.
 - **3.0.9** - Add support for `leaveFullscreenOnStop`
 - **3.0.8** - Additional stability fixes
 - **3.0.7** - Android Pie updates regarding deprecated Apache HTTP client.
