@@ -12,7 +12,9 @@ If no cast devices are available to the user, the MediaRoute button is hidden fr
 
 Within the player initialization flow, after calling `init()`, add a call to `setGoogleCastEnabled`:
 
-    `APSMediaPlayer.getInstance().setGoogleCastEnabled();`
+````
+    APSMediaPlayer.getInstance().setGoogleCastEnabled();
+````
 
 Within the `<Application>` tag of your `AndroidManifest.xml` file:
 
