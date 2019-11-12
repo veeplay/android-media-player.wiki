@@ -14,6 +14,14 @@ Within the player initialization flow, after calling `init()`, add a call to `se
 
     `APSMediaPlayer.getInstance().setGoogleCastEnabled();`
 
+Within the `<Application>` tag of your `AndroidManifest.xml` file:
+
+````
+<meta-data
+    android:name="com.google.android.gms.cast.framework.OPTIONS_PROVIDER_CLASS_NAME"
+    android:value="com.google.android.exoplayer2.ext.cast.DefaultCastOptionsProvider" />
+````
+
 
 # Adding another MediaRoute Button to the UI
 
