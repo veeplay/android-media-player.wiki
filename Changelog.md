@@ -1,4 +1,4 @@
-Veeplay SDK for Android CHANGELOG file.
+## Veeplay SDK for Android CHANGELOG file.
 
 #### 3.1.x series
 - **3.1.2** - Target SDK level increased to 29. Re-enabled Youtube overlay. General code cleanup.
