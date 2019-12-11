@@ -1,6 +1,8 @@
 ## Veeplay SDK for Android CHANGELOG file.
 
 #### 3.1.x series
+- **3.1.6** - Added Google IMA support as an alternative to the Veeplay VAST parser.
+- **3.1.5** - Support for programatically showing and hiding controls
 - **3.1.2** - Target SDK level increased to 29. Re-enabled Youtube overlay. General code cleanup.
 - **3.1.1** - Native Google Cast extension support. Memory and performance optimizations. Switched to AndroidX libraries instead of the deprecated "Android Support" libraries. Compatibility checks should be run before publishing to production, please let us know if you encounter any issues.
 #### 3.0.x series
