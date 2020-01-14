@@ -1,6 +1,7 @@
 ## Veeplay SDK for Android CHANGELOG file.
 
 #### 3.1.x series
+- **3.1.7** - Fullscreen transition regression fix.
 - **3.1.6** - Added Google IMA support as an alternative to the Veeplay VAST parser.
 - **3.1.5** - Support for programatically showing and hiding controls
 - **3.1.2** - Target SDK level increased to 29. Re-enabled Youtube overlay. General code cleanup.
