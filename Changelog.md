@@ -1,6 +1,7 @@
 ## Veeplay SDK for Android CHANGELOG file.
 
 #### 3.1.x series
+- **3.1.8** - Fix for invalid "progress" (missing offset) VAST tracking events
 - **3.1.7** - Fullscreen transition regression fix.
 - **3.1.6** - Added Google IMA support as an alternative to the Veeplay VAST parser.
 - **3.1.5** - Support for programatically showing and hiding controls
