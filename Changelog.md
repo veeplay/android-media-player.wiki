@@ -1,6 +1,7 @@
 ## Veeplay SDK for Android CHANGELOG file.
 
 #### 3.1.x series
+- **3.1.12** - Trim tracking URLs before firing
 - **3.1.10** - Player stability improvements
 - **3.1.9** - Added ADBREAK_TRIGGERED and AD_REQUESTED events
 - **3.1.8** - Fix for invalid "progress" (missing offset) VAST tracking events
