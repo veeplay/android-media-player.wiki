@@ -1,6 +1,7 @@
 ## Veeplay SDK for Android CHANGELOG file.
 
 #### 3.1.x series
+- **3.1.15** - On demand VAST ad resolution
 - **3.1.14** - Advanced viewability tracking
 - **3.1.13** - Fire click tracking beacons on demand
 - **3.1.12** - Trim tracking URLs before firing
