@@ -1,6 +1,7 @@
 ## Veeplay SDK for Android CHANGELOG file.
 
 #### 3.1.x series
+- **3.1.20** - Fix behaviour with no ad wrappers
 - **3.1.19** - Additional ad tracking events
 - **3.1.18** - Updated ExoPlayer
 - **3.1.16** - Removed MRAID components in violation of Google Play policies
