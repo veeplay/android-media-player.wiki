@@ -1,6 +1,10 @@
 ## Veeplay SDK for Android CHANGELOG file.
 
 #### 3.1.x series
+- **3.1.24** - Additional NPE Guards
+- **3.1.23** - VAST dead end handling improvements
+- **3.1.22** - Ability to pause/unpause and check the current status of IMA ad breaks
+- **3.1.21** - Dependency updates
 - **3.1.20** - Fix behaviour with no ad wrappers
 - **3.1.19** - Additional ad tracking events
 - **3.1.18** - Updated ExoPlayer
