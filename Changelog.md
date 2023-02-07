@@ -1,6 +1,7 @@
 ## Veeplay SDK for Android CHANGELOG file.
 
 #### 3.1.x series
+- **3.1.25** - Google IMA compatibility improvements - support for duration() and currentPlaybackTime()
 - **3.1.24** - Additional NPE Guards
 - **3.1.23** - VAST dead end handling improvements
 - **3.1.22** - Ability to pause/unpause and check the current status of IMA ad breaks
